@@ -1,3 +1,3 @@
 Welcome to the drawio-sample wiki!
 
-![Alt](images/someimage.png) 
+![Alt](images/Untitled Diagram.png) 
